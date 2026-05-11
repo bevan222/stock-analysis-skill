@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Analysis"
+  short_description: "Infer Taiwan listed stocks from fuzzy clues"
+  default_prompt: "Use $stock-analysis to infer likely Taiwan listed stock codes from a fuzzy code pattern and market clues."
